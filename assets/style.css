@@ -293,3 +293,5 @@
   .legal p{color:#2b2925;max-width:68ch}
   .legal a{color:var(--red);text-decoration:underline;text-underline-offset:3px}
   @media (max-width:860px){.legal-main{padding:120px 0 80px}}
+
+  .brand-name.brand-light{color:#fff}

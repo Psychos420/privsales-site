@@ -1,4 +1,10 @@
 (() => {
+  // Clickjacking guard: never render inside a foreign frame
+  if (window.top !== window.self) {
+    try { window.top.location.replace(window.location.href); } catch (_) {}
+    document.documentElement.style.display = 'none';
+    return;
+  }
   const UI = {
     en: {
       menu: 'MENU', close: 'CLOSE',
