@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 64" role="img" aria-label="PrivSales LLC">
+  <style>@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&amp;family=Manrope:wght@700&amp;display=swap');</style>
+  <rect width="64" height="64" fill="#e10600"/>
+  <path fill="#0a0a0a" fill-rule="evenodd" d="M16 12H37A14 14 0 0 1 37 40H28V52H16Z M33.53 27.6A5 5 0 1 1 40.47 27.6L41.5 35H32.5Z"/>
+  <text x="80" y="46" font-family="'Bricolage Grotesque','Arial Black',Arial,sans-serif" font-weight="800" font-size="42" letter-spacing="-1.6" fill="#0a0a0a">PrivSales<tspan fill="#e10600">.</tspan></text>
+  <text x="82" y="61" font-family="Manrope,Arial,sans-serif" font-weight="700" font-size="8.5" letter-spacing="2.4" fill="#6b6760">PRIVATE B2B SALES PARTNER · LLC</text>
+</svg>
